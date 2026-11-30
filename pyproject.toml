@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "MO", email = "bouoiararnemohamed@gmail.com" }
+    { name = "ciel", email = "bouoiararneciel@gmail.com" }
 ]
 requires-python = ">=3.11.9"
 dependencies = [
